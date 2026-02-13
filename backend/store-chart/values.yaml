@@ -1,0 +1,17 @@
+store:
+  name: store1
+  host: store1.store.local
+
+wordpress:
+  image: wordpress:latest
+  replicas: 1
+
+mysql:
+  image: mysql:8
+  database: wordpress
+  user: wpuser
+  password: wppass
+  rootPassword: rootpass
+
+storage:
+  size: 1Gi

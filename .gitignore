@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+stores.db
+
+# Node
+node_modules/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
